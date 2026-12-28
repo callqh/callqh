@@ -28,7 +28,7 @@
 ### AI Coding Tools
 
 - 🗂️ **[DSH Project Summary](https://github.com/callqh/dsh-project-summary)** — A compact floating Git overview for DeepSeek Harness: branch, changes, commits, and GitHub pull requests.
-- 🔑 **[DSH Codex OAuth](https://github.com/callqh/dsh-codex-oauth)** — Connect a ChatGPT Plus or Pro subscription to Codex from DeepSeek Harness.
+- 🔑 **[DSH Subscription OAuth](https://github.com/callqh/dsh-subscription-oauth)** — Connect ChatGPT Plus/Pro or Claude Pro/Max subscriptions to Codex and Claude from DeepSeek Harness.
 
 [Explore more repositories](https://github.com/callqh?tab=repositories)
 
